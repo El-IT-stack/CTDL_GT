@@ -1,0 +1,30 @@
+#include<iostream>
+#include<algorithm>
+
+using namespace std;
+
+void SelectionSort(int a[],int n){
+    for(int i = 0; i < n; i++){
+        int min = i;
+        for(int j = i+1; j < n; j++){
+            if(a[j] < a[min]){
+                min = j;
+            }
+        }
+        swap(a[i],a[min]);
+    }
+}
+int main(){
+    int n;
+    cin>>n;
+    int a[n];
+    for(int i = 0; i < n; i++){
+        cin>>a[i];
+    }
+    SelectionSort(a,n);
+    for(int x:a){
+        cout<<x<<" ";
+    }
+    system("pause");
+    return 0;
+}
