@@ -61,7 +61,12 @@ void post_Order(Nut* root){
 int main(){
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
-
+    Nut* root = makeNut(1);
+    Nut* nut1 = makeNut(2);
+    Nut* nut2 = makeNut(3);
+    root->firstChild = nut1;
+    nut1->lastChild = nut2;
+    pre_Order(root);
     system("pause");
     return 0;
 }
